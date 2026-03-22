@@ -39,7 +39,7 @@ https://github.com/enrikesancheztec/moviesapi/blob/main/src/main/java/com/kikeso
 4. Immutability:
 * Immutability eliminates side effects, making your code easier to reason about and thread-safe.
 
-#Summary
+# Summary
 * Role of Value Objects: Encapsulate domain-specific data and logic, provide immutability, and serve as a bridge between layers.
 * Importance of Overriding Methods:
 > * equals: Ensures logical equality based on attributes.
